@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "mini blog"
+		},
+		{
+			"path": "inventory"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "inventory"
+	}
+}
